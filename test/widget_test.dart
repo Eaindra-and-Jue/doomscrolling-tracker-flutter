@@ -7,9 +7,7 @@ void main() {
   testWidgets('navigates between features and updates Riverpod theme state', (
     tester,
   ) async {
-    await tester.pumpWidget(
-      const ProviderScope(child: DoomscrollingTrackerApp()),
-    );
+    await tester.pumpWidget(const ProviderScope(child: StillwaterApp()));
     expect(find.text('Your tracking starts here'), findsOneWidget);
 
     await tester.tap(find.text('View apps'));

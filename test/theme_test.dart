@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {
-  test('uses the Stitch palette in light and dark mode', () {
+  test('uses the Stillwater palette in light and dark mode', () {
     final light = buildAppTheme(Brightness.light).colorScheme;
     final dark = buildAppTheme(Brightness.dark).colorScheme;
 
@@ -18,11 +18,17 @@ void main() {
     expect(dark.onSurface, const Color(0xFFF5DCE6));
   });
 
-  test('uses the Stitch typography families', () {
+  test('uses Stillwater fonts for display, body, and metrics', () {
     final theme = buildAppTheme(Brightness.light);
 
     expect(theme.textTheme.displayLarge?.fontFamily, 'Titan One');
     expect(theme.textTheme.headlineMedium?.fontFamily, 'Manrope');
     expect(theme.textTheme.bodyMedium?.fontFamily, 'Manrope');
+    expect(StillwaterTypography.metric.fontFamily, 'Source Code Pro');
+    expect(StillwaterTypography.metricSmall.fontFamily, 'Source Code Pro');
+    expect(
+      StillwaterTypography.metric.fontFeatures,
+      contains(FontFeature.tabularFigures()),
+    );
   });
 }

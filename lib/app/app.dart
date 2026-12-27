@@ -1,11 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../features/profile/application/theme_mode_controller.dart';
 import 'router.dart';
 import 'theme.dart';
 
-class DoomscrollingTrackerApp extends ConsumerWidget {
-  const DoomscrollingTrackerApp({super.key});
+class StillwaterApp extends ConsumerWidget {
+  const StillwaterApp({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
