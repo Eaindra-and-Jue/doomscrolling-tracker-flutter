@@ -45,6 +45,12 @@ final appRouter = GoRouter(
   ],
   errorBuilder: (context, state) => Scaffold(
     appBar: AppBar(title: const Text('Page unavailable')),
-    body: const Center(child: Text('Page unavailable')),
+    body: Center(
+      child: FilledButton.icon(
+        onPressed: () => context.go('/'),
+        icon: const Icon(Icons.home_outlined),
+        label: const Text('Go to Today'),
+      ),
+    ),
   ),
 );

@@ -12,18 +12,17 @@ lib/
     app.dart                        Creates MaterialApp.router
     router.dart                     Defines routes with go_router
     theme.dart                      Defines colors and typography
+    theme_mode_controller.dart      App-wide appearance state
     shell/app_shell.dart            Mobile bottom bar / wider-screen rail
   features/
     home/presentation/              Today screen
     applications/presentation/      Apps screen
-    profile/
-      application/                  Appearance state and Riverpod provider
-      presentation/                 Profile screen
+    profile/presentation/            Profile screen and appearance control
 ```
 
-Only create a layer when a feature has code for it. For example, Profile has
-an `application/` layer because its appearance setting has state; the current
-Today and Apps screens do not need repositories or API clients yet.
+Only create a layer when a feature has code for it. Theme mode lives in `app/`
+because it changes the whole application; Profile only provides the control.
+The current Today and Apps screens do not need repositories or API clients yet.
 
 ### Where future code goes
 
